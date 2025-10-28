@@ -1,0 +1,143 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+body{
+background-image: url("beach.gpj.jpg");
+background-repeat: no-repeat;
+background-size: cover;
+color: white;
+}
+.container{
+    display: flex;
+    
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 10px;
+}
+.one{
+    flex-basis: 800px;
+    font-size: 30px;
+}
+.two{
+    flex-basis: 200px;
+}
+.three{
+ flex-basis: 200px;
+}
+.four{
+ flex-basis: 200px;
+}
+.five{
+    flex-basis: 200px;
+}
+.six{
+ flex-basis: 200px;
+}
+.srch{
+    background: transparent;
+    border: 1px coral solid;
+    border-right: none;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    float: left;
+    border-bottom-left-radius: 5px;
+    border-top-left-radius: 5px;
+    height: 23px;
+    width: 170px;
+    padding-left: 10px;
+}
+.btn{
+    background-color:orange;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    border: 1px coral solid;
+    height: 23px;
+    width: 100px;
+}
+.btn_name{
+    color: white;
+    font-size: 15px;
+}
+.container1{
+    display: flex;
+    font-size: 70px;
+    padding-left: 100px;
+    padding-top: 180px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.nine{
+    padding-left: 800px;
+}
+.container2{
+    font-size: 10px;
+    padding-left: 110px;
+    padding-top: 25px;
+}
+.minform{
+    margin-left: 300px;
+    margin-top: 200px;
+    background: linear-gradient(rgba(0,0,0,0.6)50%,rgba(0,0,0,0.6)50%);
+    height: 500px;
+    width: 300px;
+}
+
+.login{
+    font-size: 27px;
+    font-family:Arial, Helvetica, sans-serif;
+    color: orange;
+    background-color: beige;
+    height: 40px;
+    width: 200px;
+    text-align: center;
+    margin-top: 20px;
+    margin-left: 1200px;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+.email{
+    background: transparent;
+    margin-left: 1200px;
+    margin-top: 10px;
+    border-left: none;
+    border-top: none;
+    border-left: none;
+    border-color: orange;
+    width: 200px;
+}
+::placeholder{
+    color: white;
+}
+.password{
+    background: transparent;
+    margin-left: 1200px;
+    margin-top: 15px;
+    border-left: none;
+    border-top: none;
+    border-left: none;
+    border-color: orange;
+    width: 200px;
+}
+.but2{
+    margin-left: 1200px;
+    margin-top: 20px;
+    height: 35px;
+    width: 200px;
+    background-color: orange;
+}
+#acc{
+    padding-left: 1210px;
+    color: white;
+    font-size: 18px;
+    padding-top: 0px;
+}
+#aa{
+    padding-left:1240px ;
+    padding-top:10px;
+    color: white;
+    font-size: 18px;
+}
+
+
+
